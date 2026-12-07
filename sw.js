@@ -1,5 +1,5 @@
 // Jazmine app: pages always fetched fresh when online; saved copy used offline.
-const CACHE = 'jazmine-v3';
+const CACHE = 'jazmine-v4';
 const CORE = ['/', '/app', '/offline.html', '/logo.png', '/icon-192.png', '/reception.jpg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
