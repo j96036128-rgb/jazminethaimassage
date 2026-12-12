@@ -86,6 +86,7 @@ td:first-child{font-family:var(--display);font-size:1.08rem;font-weight:600}
 thead th{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:500}
 tbody tr:last-child td{border-bottom:0}
 td.na{color:var(--line)}
+.festive{background:var(--gold-deep);color:var(--ivory);padding-block:12px;text-align:center;font-size:.92rem;line-height:1.5}.festive b{font-family:var(--display);font-size:1.15rem;letter-spacing:.04em;font-weight:600}.festive span{display:block;opacity:.92}
 .note{font-size:.84rem;color:var(--muted)}
 .grid2{display:grid;gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -160,6 +161,11 @@ footer .inner{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 </header>
 
 <main id="top">
+  <div class="festive gut" id="festive" role="note">
+    <b>Festive prices, 24 Dec to 1 Jan: 60-minute massage £50 · 30-minute massage £30</b>
+    <span>Christmas Eve 10am–8pm · Christmas Day closed · Boxing Day 10am–8pm · Mon 28 Dec 10am–8pm · New Year's Eve 10am–8pm · New Year's Day 10am–8pm</span>
+  </div>
+  <script>try{if(new Date()>=new Date('2027-01-02T00:00:00'))document.getElementById('festive').hidden=true}catch(e){}</script>
   <div class="hero gut">
     <div class="inner">
       <div style="display:flex;flex-direction:column;gap:16px">
